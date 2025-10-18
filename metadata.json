@@ -1,0 +1,5 @@
+{
+  "name": "AI Brain Tumor Detector",
+  "description": "An advanced web application that uses a simulated deep learning model to detect, locate, and stage brain tumors from MRI scans. It provides a detailed analysis, including performance metrics and visualizations.",
+  "requestFramePermissions": []
+}
